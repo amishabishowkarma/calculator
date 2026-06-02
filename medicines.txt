@@ -1,0 +1,20 @@
+Paracetamol 500mg, Lomus,1098, 5, 45, 10
+Cetirizine 10mg, Quest,786, 4, 35, 12
+Amoxicillin 500mg, Nepal Remedies,442, 12, 110, 15
+Pantoprazole 40mg, Deurali-Janta,601, 7, 60, 8
+ORS Sachet, Time Pharma,190, 20, 180, 12
+Metformin 500mg, Lomus, 450, 6, 55, 10
+Atorvastatin 10mg, Nepal Remedies,346, 15, 130, 10
+Ibuprofen 400mg, Quest,701, 4, 38, 12
+Azithromycin 500mg, Deurali-Janta, 280, 25, 220, 6
+Omeprazole 20mg, Time Pharma,957, 5, 42, 14
+Amlodipine 5mg, Lomus, 500, 8, 72, 10
+Metronidazole 400mg, Nepal Remedies,421, 6, 50, 10
+Ciprofloxacin 500mg, Quest, 360, 18, 160, 10
+Diclofenac 50mg, Deurali-Janta, 840, 4, 35, 10
+Vitamin C 500mg, Time Pharma,1005, 3, 28, 12
+Ranitidine 150mg, Lomus,716, 4, 36, 10
+Loperamide 2mg, Nepal Remedies,477, 7, 60, 10
+Folic Acid 5mg, Quest,692, 2, 18, 14
+Albendazole 400mg, Deurali-Janta,201, 22, 190, 6
+Calcium + D3, Time Pharma,432, 9, 80, 10
